@@ -1,6 +1,9 @@
 # build output
 dist/
 
+# Local-only posts and their attachments
+/src/content/posts/private/
+
 # generated types
 .astro/
 
