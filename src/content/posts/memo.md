@@ -22,6 +22,8 @@ lang: 'zh_CN'
 - [轻风工具箱](https://app.timelessq.com/)：什么都有一点的工具箱
 - [CleverPDF](https://www.cleverpdf.com/cn)：PDF 工具
 - [RankLand](https://rl.algoux.cn/)：XCPC 榜单
+- [CompareAIDev](https://compareaidev.com/zh/)：开发工具与技术栈比对
+- [API Ranking](https://apiranking.com/)：AI API 中转站实测排行榜
 
 ## 文档
 
@@ -35,6 +37,7 @@ lang: 'zh_CN'
 - [Learn Harness Engineering](https://walkinglabs.github.io/learn-harness-engineering/zh/)
 - [智能体 Harness 工程指南](https://yeasy.gitbook.io/harness_engineering_guide)
 - [Vibe Hub](https://vibe-hub.org/)
+- [Joyful Pandas](https://inter.joyfulpandas.datawhale.club/)
 
 ## 收藏文章
 

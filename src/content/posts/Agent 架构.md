@@ -4,7 +4,7 @@ published: 2026-11-05
 updated: 2026-11-05
 description: '对 Agent 架构的探讨'
 image: ''
-tags: [AI Agent, 开发]
+tags: [Agent, 开发]
 category: '技术'
 draft: false
 lang: 'zh_CN'

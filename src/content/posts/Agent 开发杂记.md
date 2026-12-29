@@ -4,7 +4,7 @@ published: 2026-09-17
 updated: 2026-09-17
 description: '用于备忘的学习笔记，主要记录了 Agent 开发相关的内容'
 image: ''
-tags: [AI Agent, 开发, 笔记]
+tags: [Agent, 开发, 笔记]
 category: '技术'
 draft: false
 lang: 'zh_CN'
