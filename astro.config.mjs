@@ -1,7 +1,6 @@
 import sitemap from "@astrojs/sitemap";
 import svelte from "@astrojs/svelte";
 import tailwind from "@astrojs/tailwind";
-import vercel from "@astrojs/vercel";
 import { pluginCollapsibleSections } from "@expressive-code/plugin-collapsible-sections";
 import { pluginLineNumbers } from "@expressive-code/plugin-line-numbers";
 import swup from "@swup/astro";
@@ -27,6 +26,7 @@ import { remarkReadingTime } from "./src/plugins/remark-reading-time.mjs";
 
 // https://astro.build/config
 export default defineConfig({
+	output: "static",
 	site: "https://inkyo-space.vercel.app/",
 	base: "/",
 	trailingSlash: "always",
@@ -175,6 +175,4 @@ export default defineConfig({
 			},
 		},
 	},
-
-	adapter: vercel(),
 });
